@@ -248,7 +248,7 @@
           <i data-lucide="share-2" class="w-3.5 h-3.5 text-amber-300"></i>
           <span class="hidden sm:inline">分享網址</span>
         </button>
-        <a id="navGithubLink" href="https://github.com/ASSHRiving/dungeon-dev/releases" target="_blank" rel="noopener noreferrer" class="btn-obsidian px-3 py-1.5 rounded-lg text-xs font-medium flex items-center gap-1.5">
+        <a id="navGithubLink" href="https://github.com/ASSHRiving/dungeon/releases" target="_blank" rel="noopener noreferrer" class="btn-obsidian px-3 py-1.5 rounded-lg text-xs font-medium flex items-center gap-1.5">
           <i data-lucide="github" class="w-3.5 h-3.5 text-amber-300"></i>
           <span class="hidden sm:inline">Releases</span>
         </a>
@@ -340,7 +340,7 @@
         <div class="mt-5 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
           <a
             id="primaryDownloadBtn"
-            href="https://github.com/ASSHRiving/dungeon-dev/releases/latest"
+            href="https://github.com/ASSHRiving/dungeon/releases/latest"
             target="_blank"
             rel="noopener noreferrer"
             class="btn-gold flex-1 py-4 px-6 rounded-xl font-bold text-base sm:text-lg flex items-center justify-center gap-3 tracking-wide"
@@ -525,7 +525,7 @@
           </div>
           <a
             id="detailDownloadBtn"
-            href="https://github.com/ASSHRiving/dungeon-dev/releases/latest"
+            href="https://github.com/ASSHRiving/dungeon/releases/latest"
             target="_blank"
             rel="noopener noreferrer"
             class="btn-obsidian px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold flex items-center gap-2 shrink-0"
@@ -625,7 +625,7 @@
         <span><strong class="text-amber-100 font-display tracking-wider">DUNGEON</strong> ‧ Powered by GitHub Pages & GitHub Releases</span>
       </div>
       <div class="flex items-center gap-5">
-        <a href="https://github.com/ASSHRiving/dungeon-dev/releases" target="_blank" rel="noopener noreferrer" class="hover:text-amber-300 transition">
+        <a href="https://github.com/ASSHRiving/dungeon/releases" target="_blank" rel="noopener noreferrer" class="hover:text-amber-300 transition">
           前往 GitHub Releases 原始頁面
         </a>
         <a href="#top" class="hover:text-amber-300 transition flex items-center gap-1">
@@ -704,7 +704,7 @@
     // GitHub Repository 設定（只要改這兩行即可對應任何發布 Repo）
     // =========================================================
     const GITHUB_OWNER = 'ASSHRiving';
-    const GITHUB_REPO = 'dungeon-dev';
+    const GITHUB_REPO = 'dungeon';
     const RELEASES_API = `https://api.github.com/repos/${GITHUB_OWNER}/${GITHUB_REPO}/releases?per_page=10`;
     const RELEASES_PAGE_URL = `https://github.com/${GITHUB_OWNER}/${GITHUB_REPO}/releases`;
     const LATEST_RELEASE_URL = `https://github.com/${GITHUB_OWNER}/${GITHUB_REPO}/releases/latest`;
@@ -716,7 +716,7 @@
         name: '前往 GitHub Releases 查看最新檔案',
         published_at: null,
         html_url: LATEST_RELEASE_URL,
-        body: '## 歡迎來到 DUNGEON 下載中心\n\n目前瀏覽器尚未從 `ASSHRiving/dungeon-dev` 讀取到公開的 Release 檔案，可能原因如下：\n\n- 倉庫尚未發布第一個公開 Release，或仍處於 Draft（草稿）狀態\n- 倉庫目前設定為 Private（私人），GitHub 公開 API 無法匿名讀取\n- 同一網路短時間內達到 GitHub 匿名 API 呼叫上限\n\n### 解決方式\n- 確認 `ASSHRiving/dungeon-dev` 為 **Public** 且已發布含 `.zip` / `.exe` 附件的 Release\n- 本網頁一旦部署於 GitHub Pages，只要有新 Release 就會自動更新載點與更新日誌',
+        body: '## 歡迎來到 DUNGEON 下載中心\n\n目前瀏覽器尚未從 `ASSHRiving/dungeon` 讀取到公開的 Release 檔案，可能原因如下：\n\n- 倉庫尚未發布第一個公開 Release，或仍處於 Draft（草稿）狀態\n- 倉庫目前設定為 Private（私人），GitHub 公開 API 無法匿名讀取\n- 同一網路短時間內達到 GitHub 匿名 API 呼叫上限\n\n### 解決方式\n- 確認 `ASSHRiving/dungeon` 為 **Public** 且已發布含 `.zip` / `.exe` 附件的 Release\n- 本網頁一旦部署於 GitHub Pages，只要有新 Release 就會自動更新載點與更新日誌',
         assets: []
       }
     ];
